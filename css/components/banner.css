@@ -1,0 +1,38 @@
+.banner {
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.banner h1 {
+  font-family: "Momo Signature", cursive;
+  font-size: 50px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.banner p {
+  font: "Montserrat", sans-serif;
+  font-size: 30px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.banner a {
+  background-color: orange;
+  border-radius: 50px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  color: white;
+
+  transition: 0.3s ease;
+}
+
+.banner a:hover {
+  background-color: rgb(212, 145, 21);
+  box-shadow: 2px 2px 0 gray;
+}

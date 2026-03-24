@@ -1,0 +1,19 @@
+.footer {
+  background-color: darkolivegreen;
+  padding: 50px;
+  height: 100px;
+  text-align: center;
+  color: rgb(238, 236, 236);
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+.links a {
+  color: rgb(238, 236, 236);
+  font-size: 25px;
+  padding: 5px;
+}

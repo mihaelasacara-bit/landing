@@ -1,0 +1,24 @@
+.how-it-works {
+  width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  padding-bottom: 40px;
+  font: "Monterrat", sans-serif;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media(max-width: 900px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media(max-width: 500px) {
+  .container {
+    width: 300px;
+  }
+}
